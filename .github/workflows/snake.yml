@@ -35,10 +35,22 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Draw pixel streak cards
+        continue-on-error: true
+        shell: bash
+        env:
+          PROFILE: ${{ github.repository_owner }}
+        run: |
+          curl --fail --silent --show-error --location --retry 2 --max-time 30 \
+            "https://streak-stats.demolab.com/?user=${PROFILE}&type=json" |
+            python3 .github/scripts/pixel_streak.py dist
+
       - name: Deploy to Output Branch
         uses: peaceiris/actions-gh-pages@v3
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./dist
           publish_branch: output
+          # Retain the last good cards if the streak service is down.
+          keep_files: true
           commit_message: "Update snake animation [skip ci]"

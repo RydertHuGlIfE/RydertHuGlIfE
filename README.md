@@ -65,7 +65,12 @@
 <h3><img src="./assets/activity.svg" alt="GitHub activity"></h3>
 
 <p align="center">
-  <a href="https://github.com/RydertHuGlIfE"><img src="https://streak-stats.demolab.com/?user=RydertHuGlIfE&amp;theme=github-dark&amp;hide_border=true&amp;background=151329&amp;ring=FFCF6D&amp;fire=FF889F&amp;currStreakLabel=FFCF6D&amp;sideNums=FFF1CD&amp;currStreakNum=FFF1CD&amp;sideLabels=DECAFF&amp;dates=B8AAD6&amp;stroke=44355E" width="560" alt="Total contributions, current streak and longest streak on GitHub"></a>
+  <a href="https://github.com/RydertHuGlIfE">
+    <picture>
+      <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/RydertHuGlIfE/RydertHuGlIfE/output/pixel-streak-small.svg">
+      <img src="https://raw.githubusercontent.com/RydertHuGlIfE/RydertHuGlIfE/output/pixel-streak.svg" width="100%" alt="Total contributions, current streak and longest streak on GitHub">
+    </picture>
+  </a>
 </p>
 
 <p align="center">
