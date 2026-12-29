@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 44" width="540" height="44" role="img">
+  <title>What I’m working on</title>
+  <style>
+    text {font:600 20px monospace;fill:#39d5a3}
+    @media (prefers-color-scheme:light){ text {fill:#067959} }
+    .line {visibility:hidden}
+    .line:first-of-type {visibility:visible}
+    @media (prefers-reduced-motion:no-preference) {
+      @keyframes cycle {0%,24.99%{visibility:visible}25%,100%{visibility:hidden}}
+      @keyframes type {0%,24%,100%{clip-path:inset(0 100% 0 0)}12%,21%{clip-path:inset(0 0 0 0)}}
+      .line {animation:cycle 20s linear infinite, type 20s steps(var(--n)) infinite;animation-delay:var(--start)}
+    }
+  </style>
+  <g class="line" style="--n:39;--start:-20s"><text x="270" y="29" text-anchor="middle" textLength="472" lengthAdjust="spacingAndGlyphs">Building JARVIS, my AI voice assistant.</text></g>
+  <g class="line" style="--n:38;--start:-15s"><text x="270" y="29" text-anchor="middle" textLength="460" lengthAdjust="spacingAndGlyphs">Teaching an agent to play Minesweeper.</text></g>
+  <g class="line" style="--n:33;--start:-10s"><text x="270" y="29" text-anchor="middle" textLength="399" lengthAdjust="spacingAndGlyphs">Tracking faces and hand gestures.</text></g>
+  <g class="line" style="--n:23;--start:-5s"><text x="270" y="29" text-anchor="middle" textLength="278" lengthAdjust="spacingAndGlyphs">One commit at a time...</text></g>
+</svg>
