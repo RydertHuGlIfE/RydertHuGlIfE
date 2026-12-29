@@ -1,9 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="118" viewBox="0 0 380 118" role="img">
 <title>RL MINESWEEPER · Train an agent to pick its next tile from examples and rewards.</title>
-<path fill="#3c315b" d="M4 0h372v4h4v110h-4v4H4v-4H0V4h4Z"/>
-<path fill="#151329" d="M6 2h368v4h4v104h-4v4H6v-4H2V6h4Z"/>
-<rect x="2" y="6" width="3" height="104" fill="#80cdff" />
-<path fill="#262044" d="M17 25h52v4h4v54h-4v4H17v-4H13V29h4Z"/>
+<rect width="380" height="118" fill="#403562"/>
+<rect x="2" width="376" height="118" fill="#151329"/>
+<rect x="14" width="352" height="2" fill="#332b4c"/>
 <path fill="#ffcf6d" d="M56 27h3v3H56ZM56 30h3v3H56ZM47 33h3v3H47ZM56 33h3v3H56ZM62 33h3v3H62ZM65 36h6v3H65ZM53 39h9v3H53ZM56 42h3v3H56ZM56 45h3v3H56Z"/>
 <path fill="#f86674" d="M44 30h3v3H44ZM65 30h3v3H65ZM50 42h3v3H50ZM62 42h3v3H62Z"/>
 <path fill="#080918" d="M38 36h12v3H38ZM35 39h3v3H35ZM50 39h3v3H50ZM35 42h3v3H35ZM29 45h15v3H29ZM29 48h3v3H29ZM41 48h3v3H41ZM23 51h6v3H23ZM44 51h6v3H44ZM20 54h3v3H20ZM50 54h3v3H50ZM17 57h3v3H17ZM53 57h3v3H53ZM17 60h3v3H17ZM53 60h3v3H53ZM17 63h3v3H17ZM53 63h3v3H53ZM17 66h3v3H17ZM53 66h3v3H53ZM17 69h3v3H17ZM53 69h3v3H53ZM20 72h3v3H20ZM50 72h3v3H50ZM23 75h6v3H23ZM44 75h6v3H44ZM29 78h15v3H29Z"/>

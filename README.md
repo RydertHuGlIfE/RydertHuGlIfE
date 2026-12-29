@@ -20,40 +20,13 @@
 
 <h3><img src="./assets/projects.svg" alt="Featured projects"></h3>
 
-<p><a href="https://github.com/RydertHuGlIfE/rt-PDF">
-  <picture>
-    <source media="(max-width: 760px)" srcset="./assets/repo-rt-pdf-small.svg">
-    <img src="./assets/repo-rt-pdf.svg" width="100%" alt="rt-PDF — Offline Linux PDF reader and editor with split view and Markdown export">
-  </picture>
-</a></p>
-
-<p><a href="https://github.com/RydertHuGlIfE/rstui">
-  <picture>
-    <source media="(max-width: 760px)" srcset="./assets/repo-velltui-small.svg">
-    <img src="./assets/repo-velltui.svg" width="100%" alt="VELLTUI — Browse local and remote files and manage rsync transfers over SSH">
-  </picture>
-</a></p>
-
-<p><a href="https://github.com/RydertHuGlIfE/IITD_Feb26_RL_MINESWEEPER">
-  <picture>
-    <source media="(max-width: 760px)" srcset="./assets/repo-minesweeper-small.svg">
-    <img src="./assets/repo-minesweeper.svg" width="100%" alt="RL Minesweeper — Train a Minesweeper agent with SFT and Reinforce4D">
-  </picture>
-</a></p>
-
-<p><a href="https://github.com/RydertHuGlIfE/Jam_bo">
-  <picture>
-    <source media="(max-width: 760px)" srcset="./assets/repo-jam-small.svg">
-    <img src="./assets/repo-jam.svg" width="100%" alt="Jam_bo — Listen to music in sync with friends and family">
-  </picture>
-</a></p>
-
-<p><a href="https://github.com/RydertHuGlIfE/KitaabGyaani">
-  <picture>
-    <source media="(max-width: 760px)" srcset="./assets/repo-kitaab-small.svg">
-    <img src="./assets/repo-kitaab.svg" width="100%" alt="KitaabGyaani — Ask questions about your documents using LLMs">
-  </picture>
-</a></p>
+<div>
+  <a href="https://github.com/RydertHuGlIfE/rt-PDF"><picture><source media="(max-width: 760px)" srcset="./assets/repo-rt-pdf-small.svg"><img src="./assets/repo-rt-pdf.svg" width="100%" align="top" alt="rt-PDF — Offline Linux PDF reader and editor with split view and Markdown export"></picture></a><br>
+  <a href="https://github.com/RydertHuGlIfE/rstui"><picture><source media="(max-width: 760px)" srcset="./assets/repo-velltui-small.svg"><img src="./assets/repo-velltui.svg" width="100%" align="top" alt="VELLTUI — Browse local and remote files and manage rsync transfers over SSH"></picture></a><br>
+  <a href="https://github.com/RydertHuGlIfE/IITD_Feb26_RL_MINESWEEPER"><picture><source media="(max-width: 760px)" srcset="./assets/repo-minesweeper-small.svg"><img src="./assets/repo-minesweeper.svg" width="100%" align="top" alt="RL Minesweeper — Train a Minesweeper agent with SFT and Reinforce4D"></picture></a><br>
+  <a href="https://github.com/RydertHuGlIfE/Jam_bo"><picture><source media="(max-width: 760px)" srcset="./assets/repo-jam-small.svg"><img src="./assets/repo-jam.svg" width="100%" align="top" alt="Jam_bo — Listen to music in sync with friends and family"></picture></a><br>
+  <a href="https://github.com/RydertHuGlIfE/KitaabGyaani"><picture><source media="(max-width: 760px)" srcset="./assets/repo-kitaab-small.svg"><img src="./assets/repo-kitaab.svg" width="100%" align="top" alt="KitaabGyaani — Ask questions about your documents using LLMs"></picture></a>
+</div>
 
 <h3><img src="./assets/progress.svg" alt="Build progress"></h3>
 
