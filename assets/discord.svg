@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="113" height="38" viewBox="0 0 113 38" role="img" aria-label="Discord"><title>Discord</title>
+<rect x=".5" y=".5" width="112" height="37" rx="9" fill="#0d1d2d" stroke="#35495b"/>
+<path fill="#5bf2ba" d="M15 13Q17 11.5 20.5 11L21.3 12.5Q24 12 26.7 12.5L27.5 11Q31 11.5 33 13Q36 18 35.5 24Q33 26.1 29.5 27L28 25 30.3 23.6Q24 26.2 17.7 23.6L20 25 18.5 27Q15 26 12.5 24Q12 18 15 13"/><g fill="#0d1d2d"><ellipse cx="20" cy="19.5" rx="2" ry="2.35"/><ellipse cx="28" cy="19.5" rx="2" ry="2.35"/></g>
+<text x="72" y="24.5" font-size="16" font-weight="bold" font-family="Arial,Helvetica,sans-serif" fill="#ebf5ff" text-anchor="middle">Discord</text>
+</svg>
