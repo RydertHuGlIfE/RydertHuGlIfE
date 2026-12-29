@@ -1,40 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="64" viewBox="0 0 760 64" role="img">
-  <title>Currently building</title>
-  <defs>
-    <linearGradient id="night" x2="1" y2=".15">
-      <stop stop-color="#081624"/><stop offset=".55" stop-color="#0a1d2b"/><stop offset="1" stop-color="#0c303a"/>
-    </linearGradient>
-    <linearGradient id="fade">
-      <stop stop-color="#0a1c2b" stop-opacity="0"/><stop offset="1" stop-color="#0a1c2b"/>
-    </linearGradient>
-    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r=".8" fill="#92e8da" opacity=".09"/>
-    </pattern>
-    <clipPath id="edge"><rect width="760" height="64" rx="15"/></clipPath>
-  </defs>
-  <g clip-path="url(#edge)">
-    <rect width="760" height="64" fill="url(#night)"/>
-    <rect x="380" width="760" height="64" fill="url(#dots)"/>
-    <rect x="380" width="116" height="64" fill="url(#fade)" transform="translate(876 0) scale(-1 1)"/>
-    <g transform="translate(410 54) scale(1 1)" fill="none" stroke="#62d9c3" stroke-opacity="0.19">
-      <path d="M-30 82C100 45 90 -22 194 -13S280 -100 390 -90"/>
-      <path d="M-30 90C100 54 90 -16 194 -6S280 -90 390 -80"/>
-      <path d="M-30 98C100 63 90 -10 194 1S280 -80 390 -70"/>
-      <path d="M-30 106C100 72 90 -4 194 8S280 -70 390 -60"/>
-      <path d="M-30 114C100 81 90 2 194 15S280 -60 390 -50"/>
-      <path d="M-30 122C100 90 90 8 194 22S280 -50 390 -40"/>
-      <path d="M-30 130C100 99 90 14 194 29S280 -40 390 -30"/>
-      <path d="M-30 138C100 108 90 20 194 36S280 -30 390 -20"/>
-      <path d="M-30 146C100 117 90 26 194 43S280 -20 390 -10"/>
-      <path d="M-30 154C100 126 90 32 194 50S280 -10 390 0"/>
-      <path d="M-30 162C100 135 90 38 194 57S280 0 390 10"/>
-      <path d="M-30 170C100 144 90 44 194 64S280 10 390 20"/>
-    </g>
-    <path transform="translate(552 20)" d="M0 -5 1 -1 4 0 1 1 0 5 -1 1 -4 0 -1 -1Z" fill="#b3ffec" opacity=".67"/>
-    <path transform="translate(626 40)" d="M0 -5 1 -1 4 0 1 1 0 5 -1 1 -4 0 -1 -1Z" fill="#b3ffec" opacity=".67"/>
-    <path transform="translate(684 16)" d="M0 -5 1 -1 4 0 1 1 0 5 -1 1 -4 0 -1 -1Z" fill="#b3ffec" opacity=".67"/>
-  </g>
-  <rect x=".5" y=".5" rx="15" width="759" height="63" stroke="#213c49" fill="none"/>
-  <path transform="translate(23 18)" d="M25 14A11 11 0 1 1 14 3M14 8v6l4 3M20 5l.2.12M24 9l.1.2" stroke="#5bf2ba" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
-  <text x="68" y="41" font-family="Arial, Helvetica, sans-serif" font-size="25" text-anchor="start" fill="#eef7fd" font-weight="bold">Currently building</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="198" height="24" viewBox="0 0 198 24" role="img">
+<title>BUILD PROGRESS</title>
+<style>.name{fill:#decaff}@media(prefers-color-scheme:light){.name{fill:#513492}}</style>
+<path fill="#ff906b" d="M0 2h4v3h4v3h4v3h4v2h-4v3H8v3H4v3H0z"/>
+<path class="name" d="M27 5h8.42v2H27ZM27 7h2.42v2H27ZM35 7h2.42v2H35ZM27 9h2.42v2H27ZM35 9h2.42v2H35ZM27 11h8.42v2H27ZM27 13h2.42v2H27ZM35 13h2.42v2H35ZM27 15h2.42v2H27ZM35 15h2.42v2H35ZM27 17h8.42v2H27ZM39 5h2.42v2H39ZM47 5h2.42v2H47ZM39 7h2.42v2H39ZM47 7h2.42v2H47ZM39 9h2.42v2H39ZM47 9h2.42v2H47ZM39 11h2.42v2H39ZM47 11h2.42v2H47ZM39 13h2.42v2H39ZM47 13h2.42v2H47ZM39 15h2.42v2H39ZM47 15h2.42v2H47ZM41 17h6.42v2H41ZM53 5h6.42v2H53ZM55 7h2.42v2H55ZM55 9h2.42v2H55ZM55 11h2.42v2H55ZM55 13h2.42v2H55ZM55 15h2.42v2H55ZM53 17h6.42v2H53ZM63 5h2.42v2H63ZM63 7h2.42v2H63ZM63 9h2.42v2H63ZM63 11h2.42v2H63ZM63 13h2.42v2H63ZM63 15h2.42v2H63ZM63 17h10.42v2H63ZM75 5h8.42v2H75ZM75 7h2.42v2H75ZM83 7h2.42v2H83ZM75 9h2.42v2H75ZM83 9h2.42v2H83ZM75 11h2.42v2H75ZM83 11h2.42v2H83ZM75 13h2.42v2H75ZM83 13h2.42v2H83ZM75 15h2.42v2H75ZM83 15h2.42v2H83ZM75 17h8.42v2H75ZM99 5h8.42v2H99ZM99 7h2.42v2H99ZM107 7h2.42v2H107ZM99 9h2.42v2H99ZM107 9h2.42v2H107ZM99 11h8.42v2H99ZM99 13h2.42v2H99ZM99 15h2.42v2H99ZM99 17h2.42v2H99ZM111 5h8.42v2H111ZM111 7h2.42v2H111ZM119 7h2.42v2H119ZM111 9h2.42v2H111ZM119 9h2.42v2H119ZM111 11h8.42v2H111ZM111 13h2.42v2H111ZM115 13h2.42v2H115ZM111 15h2.42v2H111ZM117 15h2.42v2H117ZM111 17h2.42v2H111ZM119 17h2.42v2H119ZM125 5h6.42v2H125ZM123 7h2.42v2H123ZM131 7h2.42v2H131ZM123 9h2.42v2H123ZM131 9h2.42v2H131ZM123 11h2.42v2H123ZM131 11h2.42v2H131ZM123 13h2.42v2H123ZM131 13h2.42v2H131ZM123 15h2.42v2H123ZM131 15h2.42v2H131ZM125 17h6.42v2H125ZM137 5h8.42v2H137ZM135 7h2.42v2H135ZM135 9h2.42v2H135ZM135 11h2.42v2H135ZM139 11h6.42v2H139ZM135 13h2.42v2H135ZM143 13h2.42v2H143ZM135 15h2.42v2H135ZM143 15h2.42v2H143ZM137 17h8.42v2H137ZM147 5h8.42v2H147ZM147 7h2.42v2H147ZM155 7h2.42v2H155ZM147 9h2.42v2H147ZM155 9h2.42v2H155ZM147 11h8.42v2H147ZM147 13h2.42v2H147ZM151 13h2.42v2H151ZM147 15h2.42v2H147ZM153 15h2.42v2H153ZM147 17h2.42v2H147ZM155 17h2.42v2H155ZM159 5h10.42v2H159ZM159 7h2.42v2H159ZM159 9h2.42v2H159ZM159 11h8.42v2H159ZM159 13h2.42v2H159ZM159 15h2.42v2H159ZM159 17h10.42v2H159ZM173 5h8.42v2H173ZM171 7h2.42v2H171ZM171 9h2.42v2H171ZM173 11h6.42v2H173ZM179 13h2.42v2H179ZM179 15h2.42v2H179ZM171 17h8.42v2H171ZM185 5h8.42v2H185ZM183 7h2.42v2H183ZM183 9h2.42v2H183ZM185 11h6.42v2H185ZM191 13h2.42v2H191ZM191 15h2.42v2H191ZM183 17h8.42v2H183Z"/>
 </svg>

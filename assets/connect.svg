@@ -1,32 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="106" viewBox="0 0 760 106" role="img">
-  <title>Let’s connect</title>
-  <defs>
-    <linearGradient id="night" x2="1" y2=".15">
-      <stop stop-color="#081624"/><stop offset=".55" stop-color="#0a1d2b"/><stop offset="1" stop-color="#0c303a"/>
-    </linearGradient>
-    <linearGradient id="fade">
-      <stop stop-color="#0a1c2b" stop-opacity="0"/><stop offset="1" stop-color="#0a1c2b"/>
-    </linearGradient>
-    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r=".8" fill="#92e8da" opacity=".09"/>
-    </pattern>
-    <clipPath id="edge"><rect width="760" height="106" rx="15"/></clipPath>
-  </defs>
-  <g clip-path="url(#edge)">
-    <rect width="760" height="106" fill="url(#night)"/>
-    <rect x="380" width="760" height="106" fill="url(#dots)"/>
-    <rect x="380" width="116" height="106" fill="url(#fade)" transform="translate(876 0) scale(-1 1)"/>
-    <circle cx="640" cy="42" r="23" fill="#90f7d7"/>
-    <path fill="#145463" d="M260 112 400 70 433 81 495 49 545 70 592 48 640 68 715 28 760 50V116Z"/>
-    <path fill="#123848" d="M220 115 394 83 435 88 531 55 596 85 658 62 689 72 738 42 760 50V116Z"/>
-    <path fill="#081823" d="M0 68 49 85 83 74 135 87 216 78 299 100 418 85 461 74 565 95 678 86 760 51V116H0Z"/>
-    <g fill="#a9fbe0">
-      <path d="M521 18l1 5 5 1-5 1-1 5-1-5-5-1 5-1Z"/>
-      <path d="M710 8l1 4 4 1-4 1-1 4-1-4-4-1 4-1Z"/>
-      <circle cx="474" cy="36" r="1.4"/><circle cx="600" cy="16" r="1.2"/><circle cx="560" cy="32" r="1"/>
-    </g>
-  </g>
-  <rect x=".5" y=".5" rx="15" width="759" height="105" stroke="#213c49" fill="none"/>
-  <path transform="translate(24 36)" d="M1 0 14 13 1 26M18 26H34" stroke="#5bf2ba" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
-  <text x="80" y="60" font-family="Arial, Helvetica, sans-serif" font-size="34" text-anchor="start" fill="#eef7fd" font-weight="bold">Let’s connect</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="186" height="24" viewBox="0 0 186 24" role="img">
+<title>LET&#x27;S CONNECT</title>
+<style>.name{fill:#decaff}@media(prefers-color-scheme:light){.name{fill:#513492}}</style>
+<path fill="#ff906b" d="M0 2h4v3h4v3h4v3h4v2h-4v3H8v3H4v3H0z"/>
+<path class="name" d="M27 5h2.42v2H27ZM27 7h2.42v2H27ZM27 9h2.42v2H27ZM27 11h2.42v2H27ZM27 13h2.42v2H27ZM27 15h2.42v2H27ZM27 17h10.42v2H27ZM39 5h10.42v2H39ZM39 7h2.42v2H39ZM39 9h2.42v2H39ZM39 11h8.42v2H39ZM39 13h2.42v2H39ZM39 15h2.42v2H39ZM39 17h10.42v2H39ZM51 5h10.42v2H51ZM55 7h2.42v2H55ZM55 9h2.42v2H55ZM55 11h2.42v2H55ZM55 13h2.42v2H55ZM55 15h2.42v2H55ZM55 17h2.42v2H55ZM67 5h2.42v2H67ZM67 7h2.42v2H67ZM65 9h2.42v2H65ZM77 5h8.42v2H77ZM75 7h2.42v2H75ZM75 9h2.42v2H75ZM77 11h6.42v2H77ZM83 13h2.42v2H83ZM83 15h2.42v2H83ZM75 17h8.42v2H75ZM101 5h8.42v2H101ZM99 7h2.42v2H99ZM99 9h2.42v2H99ZM99 11h2.42v2H99ZM99 13h2.42v2H99ZM99 15h2.42v2H99ZM101 17h8.42v2H101ZM113 5h6.42v2H113ZM111 7h2.42v2H111ZM119 7h2.42v2H119ZM111 9h2.42v2H111ZM119 9h2.42v2H119ZM111 11h2.42v2H111ZM119 11h2.42v2H119ZM111 13h2.42v2H111ZM119 13h2.42v2H119ZM111 15h2.42v2H111ZM119 15h2.42v2H119ZM113 17h6.42v2H113ZM123 5h2.42v2H123ZM131 5h2.42v2H131ZM123 7h4.42v2H123ZM131 7h2.42v2H131ZM123 9h2.42v2H123ZM127 9h2.42v2H127ZM131 9h2.42v2H131ZM123 11h2.42v2H123ZM129 11h4.42v2H129ZM123 13h2.42v2H123ZM131 13h2.42v2H131ZM123 15h2.42v2H123ZM131 15h2.42v2H131ZM123 17h2.42v2H123ZM131 17h2.42v2H131ZM135 5h2.42v2H135ZM143 5h2.42v2H143ZM135 7h4.42v2H135ZM143 7h2.42v2H143ZM135 9h2.42v2H135ZM139 9h2.42v2H139ZM143 9h2.42v2H143ZM135 11h2.42v2H135ZM141 11h4.42v2H141ZM135 13h2.42v2H135ZM143 13h2.42v2H143ZM135 15h2.42v2H135ZM143 15h2.42v2H143ZM135 17h2.42v2H135ZM143 17h2.42v2H143ZM147 5h10.42v2H147ZM147 7h2.42v2H147ZM147 9h2.42v2H147ZM147 11h8.42v2H147ZM147 13h2.42v2H147ZM147 15h2.42v2H147ZM147 17h10.42v2H147ZM161 5h8.42v2H161ZM159 7h2.42v2H159ZM159 9h2.42v2H159ZM159 11h2.42v2H159ZM159 13h2.42v2H159ZM159 15h2.42v2H159ZM161 17h8.42v2H161ZM171 5h10.42v2H171ZM175 7h2.42v2H175ZM175 9h2.42v2H175ZM175 11h2.42v2H175ZM175 13h2.42v2H175ZM175 15h2.42v2H175ZM175 17h2.42v2H175Z"/>
 </svg>

@@ -1,43 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="179" viewBox="0 0 360 179" role="img">
-  <title>RL Minesweeper · Train an agent on example moves, then use reinforcement learning to improve its next pick.</title>
-  <defs>
-    <linearGradient id="night" x2="1" y2=".15">
-      <stop stop-color="#081624"/><stop offset=".55" stop-color="#0a1d2b"/><stop offset="1" stop-color="#0c303a"/>
-    </linearGradient>
-    <linearGradient id="fade">
-      <stop stop-color="#0a1c2b" stop-opacity="0"/><stop offset="1" stop-color="#0a1c2b"/>
-    </linearGradient>
-    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r=".8" fill="#92e8da" opacity=".09"/>
-    </pattern>
-    <clipPath id="edge"><rect width="360" height="179" rx="15"/></clipPath>
-  </defs>
-  <g clip-path="url(#edge)">
-    <rect width="360" height="179" fill="url(#night)"/>
-    <rect x="180" width="360" height="179" fill="url(#dots)"/>
-    <rect x="180" width="116" height="179" fill="url(#fade)" transform="translate(476 0) scale(-1 1)"/>
-    <g transform="translate(205 40) scale(0.57 1)" fill="none" stroke="#62d9c3" stroke-opacity="0.09">
-      <path d="M-30 82C100 45 90 -22 194 -13S280 -100 390 -90"/>
-      <path d="M-30 90C100 54 90 -16 194 -6S280 -90 390 -80"/>
-      <path d="M-30 98C100 63 90 -10 194 1S280 -80 390 -70"/>
-      <path d="M-30 106C100 72 90 -4 194 8S280 -70 390 -60"/>
-      <path d="M-30 114C100 81 90 2 194 15S280 -60 390 -50"/>
-      <path d="M-30 122C100 90 90 8 194 22S280 -50 390 -40"/>
-      <path d="M-30 130C100 99 90 14 194 29S280 -40 390 -30"/>
-      <path d="M-30 138C100 108 90 20 194 36S280 -30 390 -20"/>
-      <path d="M-30 146C100 117 90 26 194 43S280 -20 390 -10"/>
-      <path d="M-30 154C100 126 90 32 194 50S280 -10 390 0"/>
-      <path d="M-30 162C100 135 90 38 194 57S280 0 390 10"/>
-      <path d="M-30 170C100 144 90 44 194 64S280 10 390 20"/>
-    </g>
-    <rect width="360" height="179" fill="#071322" opacity=".24"/>
-  </g>
-  <rect x=".5" y=".5" rx="15" width="359" height="178" stroke="#213c49" fill="none"/>
-  <path transform="translate(21 18)" d="M14 7a7 7 0 1 0 .01 0M14 2v5m0 14v5M2 14h5m14 0h5M5 5l4 4m10 10 4 4M5 23l4-4m10-10 4-4M11 13l1-1" stroke="#8dcaff" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
-  <text x="62" y="40" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="start" fill="#eef7fd" font-weight="bold">RL Minesweeper</text>
-  <path transform="translate(322 25)" d="M0 13 13 0M1 0H13V12" stroke="#8dcaff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
-  <text x="22" y="75" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="start" fill="#cadde7" font-weight="normal">Train an agent on example moves,</text>
-  <text x="22" y="98" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="start" fill="#cadde7" font-weight="normal">then use reinforcement learning to</text>
-  <text x="22" y="121" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="start" fill="#cadde7" font-weight="normal">improve its next pick.</text>
-  <text x="22" y="159" font-family="monospace" font-size="14" text-anchor="start" fill="#8dcaff" font-weight="normal">Python  /  SFT  /  Reinforce4D</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="838" height="102" viewBox="0 0 838 102" role="img">
+<title>RL MINESWEEPER · Train an agent to pick its next tile from examples and rewards.</title>
+<path fill="#3c315b" d="M4 0h830v4h4v94h-4v4H4v-4H0V4h4Z"/>
+<path fill="#151329" d="M6 2h826v4h4v88h-4v4H6v-4H2V6h4Z"/>
+<rect x="2" y="6" width="3" height="88" fill="#80cdff" />
+<path fill="#262044" d="M18 11h68v4h4v68h-4v4H18v-4H14V15h4Z"/>
+<path fill="#ffcf6d" d="M66 21h3v3H66ZM66 24h3v3H66ZM57 27h3v3H57ZM66 27h3v3H66ZM72 27h3v3H72ZM75 30h6v3H75ZM63 33h9v3H63ZM66 36h3v3H66ZM66 39h3v3H66Z"/>
+<path fill="#f86674" d="M54 24h3v3H54ZM75 24h3v3H75ZM60 36h3v3H60ZM72 36h3v3H72Z"/>
+<path fill="#080918" d="M48 30h12v3H48ZM45 33h3v3H45ZM60 33h3v3H60ZM45 36h3v3H45ZM39 39h15v3H39ZM39 42h3v3H39ZM51 42h3v3H51ZM33 45h6v3H33ZM54 45h6v3H54ZM30 48h3v3H30ZM60 48h3v3H60ZM27 51h3v3H27ZM63 51h3v3H63ZM27 54h3v3H27ZM63 54h3v3H63ZM27 57h3v3H27ZM63 57h3v3H63ZM27 60h3v3H27ZM63 60h3v3H63ZM27 63h3v3H27ZM63 63h3v3H63ZM30 66h3v3H30ZM60 66h3v3H60ZM33 69h6v3H33ZM54 69h6v3H54ZM39 72h15v3H39Z"/>
+<path fill="#fff6dd" d="M63 30h12v3H63ZM39 48h6v3H39ZM36 51h6v3H36ZM33 54h6v3H33ZM33 57h3v3H33Z"/>
+<path fill="#64618e" d="M42 42h9v3H42ZM45 48h6v3H45ZM42 51h9v3H42ZM39 54h12v3H39ZM36 57h15v3H36ZM33 60h15v3H33ZM33 63h12v3H33ZM33 66h9v3H33Z"/>
+<path fill="#bca8ee" d="M39 45h15v3H39ZM33 48h6v3H33ZM57 48h3v3H57ZM30 51h6v3H30ZM60 51h3v3H60ZM30 54h3v3H30ZM30 57h3v3H30ZM30 60h3v3H30ZM30 63h3v3H30Z"/>
+<path fill="#333158" d="M51 48h6v3H51ZM51 51h9v3H51ZM51 54h12v3H51ZM51 57h12v3H51ZM48 60h15v3H48ZM45 63h18v3H45ZM42 66h18v3H42ZM39 69h15v3H39Z"/>
+<path fill="#80cdff" d="M104 24h10.65v2.5H104ZM104 26.5h3.15v2.5H104ZM114 26.5h3.15v2.5H114ZM104 29h3.15v2.5H104ZM114 29h3.15v2.5H114ZM104 31.5h10.65v2.5H104ZM104 34h3.15v2.5H104ZM109 34h3.15v2.5H109ZM104 36.5h3.15v2.5H104ZM111.5 36.5h3.15v2.5H111.5ZM104 39h3.15v2.5H104ZM114 39h3.15v2.5H114ZM119 24h3.15v2.5H119ZM119 26.5h3.15v2.5H119ZM119 29h3.15v2.5H119ZM119 31.5h3.15v2.5H119ZM119 34h3.15v2.5H119ZM119 36.5h3.15v2.5H119ZM119 39h13.15v2.5H119ZM149 24h3.15v2.5H149ZM159 24h3.15v2.5H159ZM149 26.5h5.65v2.5H149ZM156.5 26.5h5.65v2.5H156.5ZM149 29h3.15v2.5H149ZM154 29h3.15v2.5H154ZM159 29h3.15v2.5H159ZM149 31.5h3.15v2.5H149ZM154 31.5h3.15v2.5H154ZM159 31.5h3.15v2.5H159ZM149 34h3.15v2.5H149ZM159 34h3.15v2.5H159ZM149 36.5h3.15v2.5H149ZM159 36.5h3.15v2.5H159ZM149 39h3.15v2.5H149ZM159 39h3.15v2.5H159ZM166.5 24h8.15v2.5H166.5ZM169 26.5h3.15v2.5H169ZM169 29h3.15v2.5H169ZM169 31.5h3.15v2.5H169ZM169 34h3.15v2.5H169ZM169 36.5h3.15v2.5H169ZM166.5 39h8.15v2.5H166.5ZM179 24h3.15v2.5H179ZM189 24h3.15v2.5H189ZM179 26.5h5.65v2.5H179ZM189 26.5h3.15v2.5H189ZM179 29h3.15v2.5H179ZM184 29h3.15v2.5H184ZM189 29h3.15v2.5H189ZM179 31.5h3.15v2.5H179ZM186.5 31.5h5.65v2.5H186.5ZM179 34h3.15v2.5H179ZM189 34h3.15v2.5H189ZM179 36.5h3.15v2.5H179ZM189 36.5h3.15v2.5H189ZM179 39h3.15v2.5H179ZM189 39h3.15v2.5H189ZM194 24h13.15v2.5H194ZM194 26.5h3.15v2.5H194ZM194 29h3.15v2.5H194ZM194 31.5h10.65v2.5H194ZM194 34h3.15v2.5H194ZM194 36.5h3.15v2.5H194ZM194 39h13.15v2.5H194ZM211.5 24h10.65v2.5H211.5ZM209 26.5h3.15v2.5H209ZM209 29h3.15v2.5H209ZM211.5 31.5h8.15v2.5H211.5ZM219 34h3.15v2.5H219ZM219 36.5h3.15v2.5H219ZM209 39h10.65v2.5H209ZM224 24h3.15v2.5H224ZM234 24h3.15v2.5H234ZM224 26.5h3.15v2.5H224ZM234 26.5h3.15v2.5H234ZM224 29h3.15v2.5H224ZM234 29h3.15v2.5H234ZM224 31.5h3.15v2.5H224ZM229 31.5h3.15v2.5H229ZM234 31.5h3.15v2.5H234ZM224 34h3.15v2.5H224ZM229 34h3.15v2.5H229ZM234 34h3.15v2.5H234ZM224 36.5h3.15v2.5H224ZM229 36.5h3.15v2.5H229ZM234 36.5h3.15v2.5H234ZM226.5 39h3.15v2.5H226.5ZM231.5 39h3.15v2.5H231.5ZM239 24h13.15v2.5H239ZM239 26.5h3.15v2.5H239ZM239 29h3.15v2.5H239ZM239 31.5h10.65v2.5H239ZM239 34h3.15v2.5H239ZM239 36.5h3.15v2.5H239ZM239 39h13.15v2.5H239ZM254 24h13.15v2.5H254ZM254 26.5h3.15v2.5H254ZM254 29h3.15v2.5H254ZM254 31.5h10.65v2.5H254ZM254 34h3.15v2.5H254ZM254 36.5h3.15v2.5H254ZM254 39h13.15v2.5H254ZM269 24h10.65v2.5H269ZM269 26.5h3.15v2.5H269ZM279 26.5h3.15v2.5H279ZM269 29h3.15v2.5H269ZM279 29h3.15v2.5H279ZM269 31.5h10.65v2.5H269ZM269 34h3.15v2.5H269ZM269 36.5h3.15v2.5H269ZM269 39h3.15v2.5H269ZM284 24h13.15v2.5H284ZM284 26.5h3.15v2.5H284ZM284 29h3.15v2.5H284ZM284 31.5h10.65v2.5H284ZM284 34h3.15v2.5H284ZM284 36.5h3.15v2.5H284ZM284 39h13.15v2.5H284ZM299 24h10.65v2.5H299ZM299 26.5h3.15v2.5H299ZM309 26.5h3.15v2.5H309ZM299 29h3.15v2.5H299ZM309 29h3.15v2.5H309ZM299 31.5h10.65v2.5H299ZM299 34h3.15v2.5H299ZM304 34h3.15v2.5H304ZM299 36.5h3.15v2.5H299ZM306.5 36.5h3.15v2.5H306.5ZM299 39h3.15v2.5H299ZM309 39h3.15v2.5H309Z"/>
+<path fill="#80cdff" d="M801 19h18v18h-4V26l-13 13-3-3 13-13h-11Z"/>
+<text x="772" y="40" font-family="monospace" font-size="15" font-weight="bold" fill="#b8aad6" text-anchor="end">SFT  /  REINFORCE4D</text>
+<text x="104" y="75" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="normal" fill="#e6e0f6" text-anchor="start">Train an agent to pick its next tile from examples and rewards.</text>
 </svg>

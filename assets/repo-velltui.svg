@@ -1,43 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="179" viewBox="0 0 360 179" role="img">
-  <title>VELLTUI · Browse local and remote files, save server profiles and track transfers from one terminal window.</title>
-  <defs>
-    <linearGradient id="night" x2="1" y2=".15">
-      <stop stop-color="#081624"/><stop offset=".55" stop-color="#0a1d2b"/><stop offset="1" stop-color="#0c303a"/>
-    </linearGradient>
-    <linearGradient id="fade">
-      <stop stop-color="#0a1c2b" stop-opacity="0"/><stop offset="1" stop-color="#0a1c2b"/>
-    </linearGradient>
-    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r=".8" fill="#92e8da" opacity=".09"/>
-    </pattern>
-    <clipPath id="edge"><rect width="360" height="179" rx="15"/></clipPath>
-  </defs>
-  <g clip-path="url(#edge)">
-    <rect width="360" height="179" fill="url(#night)"/>
-    <rect x="180" width="360" height="179" fill="url(#dots)"/>
-    <rect x="180" width="116" height="179" fill="url(#fade)" transform="translate(476 0) scale(-1 1)"/>
-    <g transform="translate(205 26) scale(0.57 1)" fill="none" stroke="#62d9c3" stroke-opacity="0.09">
-      <path d="M-30 82C100 45 90 -22 194 -13S280 -100 390 -90"/>
-      <path d="M-30 90C100 54 90 -16 194 -6S280 -90 390 -80"/>
-      <path d="M-30 98C100 63 90 -10 194 1S280 -80 390 -70"/>
-      <path d="M-30 106C100 72 90 -4 194 8S280 -70 390 -60"/>
-      <path d="M-30 114C100 81 90 2 194 15S280 -60 390 -50"/>
-      <path d="M-30 122C100 90 90 8 194 22S280 -50 390 -40"/>
-      <path d="M-30 130C100 99 90 14 194 29S280 -40 390 -30"/>
-      <path d="M-30 138C100 108 90 20 194 36S280 -30 390 -20"/>
-      <path d="M-30 146C100 117 90 26 194 43S280 -20 390 -10"/>
-      <path d="M-30 154C100 126 90 32 194 50S280 -10 390 0"/>
-      <path d="M-30 162C100 135 90 38 194 57S280 0 390 10"/>
-      <path d="M-30 170C100 144 90 44 194 64S280 10 390 20"/>
-    </g>
-    <rect width="360" height="179" fill="#071322" opacity=".24"/>
-  </g>
-  <rect x=".5" y=".5" rx="15" width="359" height="178" stroke="#213c49" fill="none"/>
-  <path transform="translate(21 18)" d="M2 5H26V23H2ZM7 10l4 4-4 4m8 0h6" stroke="#55dab5" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
-  <text x="62" y="40" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="start" fill="#eef7fd" font-weight="bold">VELLTUI</text>
-  <path transform="translate(322 25)" d="M0 13 13 0M1 0H13V12" stroke="#55dab5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
-  <text x="22" y="75" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="start" fill="#cadde7" font-weight="normal">Browse local and remote files, save</text>
-  <text x="22" y="98" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="start" fill="#cadde7" font-weight="normal">server profiles and track transfers</text>
-  <text x="22" y="121" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="start" fill="#cadde7" font-weight="normal">from one terminal window.</text>
-  <text x="22" y="159" font-family="monospace" font-size="14" text-anchor="start" fill="#55dab5" font-weight="normal">Python  /  rsync  /  SSH</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="838" height="102" viewBox="0 0 838 102" role="img">
+<title>VELLTUI · Browse local and remote files and run transfers from the terminal.</title>
+<path fill="#3c315b" d="M4 0h830v4h4v94h-4v4H4v-4H0V4h4Z"/>
+<path fill="#151329" d="M6 2h826v4h4v88h-4v4H6v-4H2V6h4Z"/>
+<rect x="2" y="6" width="3" height="88" fill="#72f7ce" />
+<path fill="#262044" d="M18 11h68v4h4v68h-4v4H18v-4H14V15h4Z"/>
+<path fill="#080918" d="M27 21h51v3H27ZM24 24h3v3H24ZM78 24h3v3H78ZM24 27h3v3H24ZM30 27h45v3H30ZM78 27h3v3H78ZM24 30h3v3H24ZM30 30h3v3H30ZM78 30h3v3H78ZM24 33h3v3H24ZM30 33h3v3H30ZM72 33h3v3H72ZM78 33h3v3H78ZM24 36h3v3H24ZM30 36h3v3H30ZM72 36h3v3H72ZM78 36h3v3H78ZM24 39h3v3H24ZM30 39h3v3H30ZM72 39h3v3H72ZM78 39h3v3H78ZM24 42h3v3H24ZM30 42h3v3H30ZM72 42h3v3H72ZM78 42h3v3H78ZM24 45h3v3H24ZM30 45h3v3H30ZM72 45h3v3H72ZM78 45h3v3H78ZM24 48h3v3H24ZM30 48h3v3H30ZM72 48h3v3H72ZM78 48h3v3H78ZM24 51h3v3H24ZM30 51h45v3H30ZM78 51h3v3H78ZM24 54h3v3H24ZM78 54h3v3H78ZM24 57h3v3H24ZM78 57h3v3H78ZM27 60h51v3H27ZM45 63h3v3H45ZM57 63h3v3H57ZM42 66h3v3H42ZM60 66h3v3H60ZM36 69h6v3H36ZM63 69h6v3H63ZM33 72h3v3H33ZM69 72h3v3H69ZM36 75h33v3H36Z"/>
+<path fill="#fff6dd" d="M27 24h3v3H27ZM27 27h3v3H27ZM27 30h3v3H27ZM27 33h3v3H27ZM27 36h3v3H27ZM27 39h3v3H27ZM27 42h3v3H27ZM27 45h3v3H27ZM27 48h3v3H27ZM27 51h3v3H27ZM27 54h48v3H27ZM42 69h21v3H42Z"/>
+<path fill="#bca8ee" d="M30 24h48v3H30ZM75 27h3v3H75ZM75 30h3v3H75ZM75 33h3v3H75ZM75 36h3v3H75ZM75 39h3v3H75ZM75 42h3v3H75ZM75 45h3v3H75ZM75 48h3v3H75ZM75 51h3v3H75ZM75 54h3v3H75ZM27 57h39v3H27ZM75 57h3v3H75ZM45 66h15v3H45ZM36 72h33v3H36Z"/>
+<path fill="#333158" d="M33 30h42v3H33ZM33 33h6v3H33ZM42 33h30v3H42ZM33 36h9v3H33ZM45 36h27v3H45ZM33 39h12v3H33ZM48 39h24v3H48ZM33 42h9v3H33ZM45 42h27v3H45ZM33 45h6v3H33ZM42 45h9v3H42ZM66 45h6v3H66ZM33 48h39v3H33Z"/>
+<path fill="#72f7ce" d="M39 33h3v3H39ZM42 36h3v3H42ZM45 39h3v3H45ZM42 42h3v3H42ZM39 45h3v3H39ZM51 45h15v3H51ZM66 57h9v3H66Z"/>
+<path fill="#64618e" d="M48 63h9v3H48Z"/>
+<path fill="#72f7ce" d="M104 24h3.15v2.5H104ZM114 24h3.15v2.5H114ZM104 26.5h3.15v2.5H104ZM114 26.5h3.15v2.5H114ZM104 29h3.15v2.5H104ZM114 29h3.15v2.5H114ZM104 31.5h3.15v2.5H104ZM114 31.5h3.15v2.5H114ZM104 34h3.15v2.5H104ZM114 34h3.15v2.5H114ZM106.5 36.5h3.15v2.5H106.5ZM111.5 36.5h3.15v2.5H111.5ZM109 39h3.15v2.5H109ZM119 24h13.15v2.5H119ZM119 26.5h3.15v2.5H119ZM119 29h3.15v2.5H119ZM119 31.5h10.65v2.5H119ZM119 34h3.15v2.5H119ZM119 36.5h3.15v2.5H119ZM119 39h13.15v2.5H119ZM134 24h3.15v2.5H134ZM134 26.5h3.15v2.5H134ZM134 29h3.15v2.5H134ZM134 31.5h3.15v2.5H134ZM134 34h3.15v2.5H134ZM134 36.5h3.15v2.5H134ZM134 39h13.15v2.5H134ZM149 24h3.15v2.5H149ZM149 26.5h3.15v2.5H149ZM149 29h3.15v2.5H149ZM149 31.5h3.15v2.5H149ZM149 34h3.15v2.5H149ZM149 36.5h3.15v2.5H149ZM149 39h13.15v2.5H149ZM164 24h13.15v2.5H164ZM169 26.5h3.15v2.5H169ZM169 29h3.15v2.5H169ZM169 31.5h3.15v2.5H169ZM169 34h3.15v2.5H169ZM169 36.5h3.15v2.5H169ZM169 39h3.15v2.5H169ZM179 24h3.15v2.5H179ZM189 24h3.15v2.5H189ZM179 26.5h3.15v2.5H179ZM189 26.5h3.15v2.5H189ZM179 29h3.15v2.5H179ZM189 29h3.15v2.5H189ZM179 31.5h3.15v2.5H179ZM189 31.5h3.15v2.5H189ZM179 34h3.15v2.5H179ZM189 34h3.15v2.5H189ZM179 36.5h3.15v2.5H179ZM189 36.5h3.15v2.5H189ZM181.5 39h8.15v2.5H181.5ZM196.5 24h8.15v2.5H196.5ZM199 26.5h3.15v2.5H199ZM199 29h3.15v2.5H199ZM199 31.5h3.15v2.5H199ZM199 34h3.15v2.5H199ZM199 36.5h3.15v2.5H199ZM196.5 39h8.15v2.5H196.5Z"/>
+<path fill="#72f7ce" d="M801 19h18v18h-4V26l-13 13-3-3 13-13h-11Z"/>
+<text x="772" y="40" font-family="monospace" font-size="15" font-weight="bold" fill="#b8aad6" text-anchor="end">RSYNC  /  SSH</text>
+<text x="104" y="75" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="normal" fill="#e6e0f6" text-anchor="start">Browse local and remote files and run transfers from the terminal.</text>
 </svg>

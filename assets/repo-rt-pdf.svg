@@ -1,44 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="728" height="162" viewBox="0 0 728 162" role="img">
-  <title>rt-PDF · Read and edit PDFs offline on Linux. Compare papers side by side and export highlights to Markdown with the original page numbers.</title>
-  <defs>
-    <linearGradient id="night" x2="1" y2=".15">
-      <stop stop-color="#081624"/><stop offset=".55" stop-color="#0a1d2b"/><stop offset="1" stop-color="#0c303a"/>
-    </linearGradient>
-    <linearGradient id="fade">
-      <stop stop-color="#0a1c2b" stop-opacity="0"/><stop offset="1" stop-color="#0a1c2b"/>
-    </linearGradient>
-    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r=".8" fill="#92e8da" opacity=".09"/>
-    </pattern>
-    <clipPath id="edge"><rect width="728" height="162" rx="15"/></clipPath>
-  </defs>
-  <g clip-path="url(#edge)">
-    <rect width="728" height="162" fill="url(#night)"/>
-    <rect x="364" width="728" height="162" fill="url(#dots)"/>
-    <rect x="364" width="116" height="162" fill="url(#fade)" transform="translate(844 0) scale(-1 1)"/>
-    <g transform="translate(524 12) scale(1 1)" fill="none" stroke="#62d9c3" stroke-opacity="0.09">
-      <path d="M-30 82C100 45 90 -22 194 -13S280 -100 390 -90"/>
-      <path d="M-30 90C100 54 90 -16 194 -6S280 -90 390 -80"/>
-      <path d="M-30 98C100 63 90 -10 194 1S280 -80 390 -70"/>
-      <path d="M-30 106C100 72 90 -4 194 8S280 -70 390 -60"/>
-      <path d="M-30 114C100 81 90 2 194 15S280 -60 390 -50"/>
-      <path d="M-30 122C100 90 90 8 194 22S280 -50 390 -40"/>
-      <path d="M-30 130C100 99 90 14 194 29S280 -40 390 -30"/>
-      <path d="M-30 138C100 108 90 20 194 36S280 -30 390 -20"/>
-      <path d="M-30 146C100 117 90 26 194 43S280 -20 390 -10"/>
-      <path d="M-30 154C100 126 90 32 194 50S280 -10 390 0"/>
-      <path d="M-30 162C100 135 90 38 194 57S280 0 390 10"/>
-      <path d="M-30 170C100 144 90 44 194 64S280 10 390 20"/>
-    </g>
-    <path transform="translate(520 20)" d="M0 -5 1 -1 4 0 1 1 0 5 -1 1 -4 0 -1 -1Z" fill="#b3ffec" opacity=".67"/>
-    <path transform="translate(594 40)" d="M0 -5 1 -1 4 0 1 1 0 5 -1 1 -4 0 -1 -1Z" fill="#b3ffec" opacity=".67"/>
-    <path transform="translate(652 16)" d="M0 -5 1 -1 4 0 1 1 0 5 -1 1 -4 0 -1 -1Z" fill="#b3ffec" opacity=".67"/>
-  </g>
-  <rect x=".5" y=".5" rx="15" width="727" height="161" stroke="#213c49" fill="none"/>
-  <path transform="translate(21 18)" d="M5 2h12l6 6v18H5ZM17 2v7h6M10 14h8m-8 5h6" stroke="#58e6bc" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
-  <text x="62" y="40" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="start" fill="#eef7fd" font-weight="bold">rt-PDF</text>
-  <path transform="translate(690 25)" d="M0 13 13 0M1 0H13V12" stroke="#58e6bc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
-  <text x="22" y="75" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="start" fill="#cadde7" font-weight="normal">Read and edit PDFs offline on Linux. Compare papers side by side</text>
-  <text x="22" y="98" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="start" fill="#cadde7" font-weight="normal">and export highlights to Markdown with the original page numbers.</text>
-  <text x="22" y="142" font-family="monospace" font-size="15" text-anchor="start" fill="#58e6bc" font-weight="normal">Python  /  Linux  /  Offline PDF editor</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="838" height="102" viewBox="0 0 838 102" role="img">
+<title>RT-PDF · Compare PDFs side by side and export highlights to Markdown.</title>
+<path fill="#3c315b" d="M4 0h830v4h4v94h-4v4H4v-4H0V4h4Z"/>
+<path fill="#151329" d="M6 2h826v4h4v88h-4v4H6v-4H2V6h4Z"/>
+<rect x="2" y="6" width="3" height="88" fill="#ff889f" />
+<path fill="#262044" d="M18 11h68v4h4v68h-4v4H18v-4H14V15h4Z"/>
+<path fill="#080918" d="M33 21h30v3H33ZM30 24h3v3H30ZM60 24h6v3H60ZM30 27h3v3H30ZM60 27h3v3H60ZM66 27h3v3H66ZM30 30h3v3H30ZM60 30h3v3H60ZM69 30h3v3H69ZM30 33h3v3H30ZM60 33h3v3H60ZM72 33h3v3H72ZM30 36h3v3H30ZM60 36h18v3H60ZM30 39h3v3H30ZM75 39h3v3H75ZM30 42h3v3H30ZM75 42h3v3H75ZM30 45h3v3H30ZM75 45h3v3H75ZM30 48h3v3H30ZM75 48h3v3H75ZM30 51h3v3H30ZM75 51h3v3H75ZM24 54h54v3H24ZM24 57h3v3H24ZM75 57h3v3H75ZM24 60h3v3H24ZM75 60h3v3H75ZM24 63h3v3H24ZM75 63h3v3H75ZM24 66h3v3H24ZM75 66h3v3H75ZM24 69h3v3H24ZM75 69h3v3H75ZM24 72h3v3H24ZM75 72h3v3H75ZM27 75h48v3H27Z"/>
+<path fill="#fff6dd" d="M33 24h27v3H33ZM33 27h3v3H33ZM33 30h3v3H33ZM33 33h3v3H33ZM33 36h3v3H33ZM33 39h3v3H33ZM33 42h3v3H33ZM33 45h3v3H33ZM33 48h3v3H33ZM33 51h3v3H33ZM30 60h9v3H30ZM42 60h6v3H42ZM54 60h9v3H54ZM30 63h3v3H30ZM36 63h3v3H36ZM42 63h3v3H42ZM48 63h3v3H48ZM54 63h3v3H54ZM30 66h9v3H30ZM42 66h3v3H42ZM48 66h3v3H48ZM54 66h6v3H54ZM30 69h3v3H30ZM42 69h6v3H42ZM54 69h3v3H54Z"/>
+<path fill="#ffe5b4" d="M36 27h24v3H36ZM36 30h24v3H36ZM36 33h24v3H36ZM36 36h24v3H36ZM36 39h36v3H36ZM36 42h3v3H36ZM63 42h9v3H63ZM36 45h36v3H36ZM36 48h3v3H36ZM69 48h6v3H69ZM36 51h36v3H36Z"/>
+<path fill="#ffcf6d" d="M63 27h3v3H63ZM63 30h6v3H63ZM63 33h9v3H63Z"/>
+<path fill="#bca8ee" d="M72 39h3v3H72ZM72 42h3v3H72ZM72 45h3v3H72ZM72 51h3v3H72Z"/>
+<path fill="#64618e" d="M39 42h24v3H39ZM39 48h30v3H39Z"/>
+<path fill="#f86674" d="M27 57h48v3H27ZM27 60h3v3H27ZM39 60h3v3H39ZM48 60h6v3H48ZM63 60h12v3H63ZM27 63h3v3H27ZM33 63h3v3H33ZM39 63h3v3H39ZM45 63h3v3H45ZM51 63h3v3H51ZM57 63h18v3H57ZM27 66h3v3H27ZM39 66h3v3H39ZM45 66h3v3H45ZM51 66h3v3H51ZM60 66h15v3H60ZM27 69h3v3H27ZM33 69h9v3H33ZM48 69h6v3H48ZM57 69h18v3H57ZM27 72h48v3H27Z"/>
+<path fill="#ff889f" d="M104 24h10.65v2.5H104ZM104 26.5h3.15v2.5H104ZM114 26.5h3.15v2.5H114ZM104 29h3.15v2.5H104ZM114 29h3.15v2.5H114ZM104 31.5h10.65v2.5H104ZM104 34h3.15v2.5H104ZM109 34h3.15v2.5H109ZM104 36.5h3.15v2.5H104ZM111.5 36.5h3.15v2.5H111.5ZM104 39h3.15v2.5H104ZM114 39h3.15v2.5H114ZM119 24h13.15v2.5H119ZM124 26.5h3.15v2.5H124ZM124 29h3.15v2.5H124ZM124 31.5h3.15v2.5H124ZM124 34h3.15v2.5H124ZM124 36.5h3.15v2.5H124ZM124 39h3.15v2.5H124ZM134 31.5h13.15v2.5H134ZM149 24h10.65v2.5H149ZM149 26.5h3.15v2.5H149ZM159 26.5h3.15v2.5H159ZM149 29h3.15v2.5H149ZM159 29h3.15v2.5H159ZM149 31.5h10.65v2.5H149ZM149 34h3.15v2.5H149ZM149 36.5h3.15v2.5H149ZM149 39h3.15v2.5H149ZM164 24h10.65v2.5H164ZM164 26.5h3.15v2.5H164ZM174 26.5h3.15v2.5H174ZM164 29h3.15v2.5H164ZM174 29h3.15v2.5H174ZM164 31.5h3.15v2.5H164ZM174 31.5h3.15v2.5H174ZM164 34h3.15v2.5H164ZM174 34h3.15v2.5H174ZM164 36.5h3.15v2.5H164ZM174 36.5h3.15v2.5H174ZM164 39h10.65v2.5H164ZM179 24h13.15v2.5H179ZM179 26.5h3.15v2.5H179ZM179 29h3.15v2.5H179ZM179 31.5h10.65v2.5H179ZM179 34h3.15v2.5H179ZM179 36.5h3.15v2.5H179ZM179 39h3.15v2.5H179Z"/>
+<path fill="#ff889f" d="M801 19h18v18h-4V26l-13 13-3-3 13-13h-11Z"/>
+<text x="772" y="40" font-family="monospace" font-size="15" font-weight="bold" fill="#b8aad6" text-anchor="end">PYTHON  /  LINUX</text>
+<text x="104" y="75" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="normal" fill="#e6e0f6" text-anchor="start">Compare PDFs side by side and export highlights to Markdown.</text>
 </svg>
