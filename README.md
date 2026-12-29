@@ -8,9 +8,15 @@
 
 <h3><img src="./assets/terminal.svg" alt="About me"></h3>
 
-I’m **Varun**. I build Linux tools in Python. I started [rt-PDF](https://github.com/RydertHuGlIfE/rt-PDF) because I couldn’t find a PDF reader I liked. I built [VELLTUI](https://github.com/RydertHuGlIfE/rstui) to manage file transfers without leaving the terminal.
+<p>
+  <picture><source media="(max-width: 760px)" srcset="./assets/bio-intro-small.svg"><img src="./assets/bio-intro.svg" width="100%" alt="I'm Varun. I build Linux tools in Python."></picture><br>
+  <a href="https://github.com/RydertHuGlIfE/rt-PDF"><picture><source media="(max-width: 760px)" srcset="./assets/bio-pdf-small.svg"><img src="./assets/bio-pdf.svg" width="100%" alt="I started rt-PDF because I couldn't find a PDF reader I liked."></picture></a><br>
+  <a href="https://github.com/RydertHuGlIfE/rstui"><picture><source media="(max-width: 760px)" srcset="./assets/bio-tui-small.svg"><img src="./assets/bio-tui.svg" width="100%" alt="I built VELLTUI to transfer files from the terminal."></picture></a>
+</p>
 
-For fun, I’m teaching an agent to play **Minesweeper** and building **JARVIS**, my AI voice assistant.
+<p>
+  <picture><source media="(max-width: 760px)" srcset="./assets/bio-ai-small.svg"><img src="./assets/bio-ai.svg" width="100%" alt="For fun, I'm teaching an agent to play Minesweeper and building JARVIS, my AI voice assistant."></picture>
+</p>
 
 <h3><img src="./assets/projects.svg" alt="Featured projects"></h3>
 
@@ -85,12 +91,15 @@ For fun, I’m teaching an agent to play **Minesweeper** and building **JARVIS**
 
 <h3><img src="./assets/connect.svg" alt="Let’s connect"></h3>
 
-Trying out one of my tools? Tell me what worked and what got in your way. If you’re building a Linux app or training a game agent, send me your repo on [Discord](https://discord.com/users/844143559509803023).
+<p>
+  <picture><source media="(max-width: 760px)" srcset="./assets/contact-note-small.svg"><img src="./assets/contact-note.svg" width="100%" alt="Tried one of my tools? Tell me what worked and what got in your way."></picture><br>
+  <a href="https://discord.com/users/844143559509803023"><picture><source media="(max-width: 760px)" srcset="./assets/contact-chat-small.svg"><img src="./assets/contact-chat.svg" width="100%" alt="Building a Linux app or a game agent? Send me your repo on Discord."></picture></a>
+</p>
 
 <p align="center">
-  <a href="https://portfolio-cyan-iota-24.vercel.app/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/varun-chauhan-174107288/">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="https://github.com/RydertHuGlIfE?tab=repositories">All repositories</a>
+  <a href="https://portfolio-cyan-iota-24.vercel.app/"><img src="./assets/portfolio.svg" alt="Portfolio" height="30"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/varun-chauhan-174107288/"><img src="./assets/linkedin.svg" alt="LinkedIn" height="30"></a>&nbsp;
+  <a href="https://github.com/RydertHuGlIfE?tab=repositories"><img src="./assets/repos.svg" alt="All repositories" height="30"></a>
   <br><br>
   <a href="https://github.com/RydertHuGlIfE?tab=followers"><img src="https://img.shields.io/github/followers/RydertHuGlIfE?style=flat-square&amp;logo=github&amp;label=Followers&amp;labelColor=292342&amp;color=ffcf6d" alt="GitHub followers"></a>
 </p>
