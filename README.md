@@ -8,22 +8,21 @@
   <a href="https://discord.com/users/844143559509803023"><img src="./assets/discord.svg" alt="Discord" height="32"></a>
 </p>
 
-## <img src="./assets/terminal.svg" width="24" align="middle" alt=""> About me
+<h2><img src="./assets/terminal.svg" width="100%" alt="About me"></h2>
 
-Hey, I’m **Varun** 👋 I build tools for things I do every day on Linux. I couldn’t find a PDF reader I liked, so I started building [my own](https://github.com/RydertHuGlIfE/rt-PDF).
+I’m **Varun Chauhan** (`Ryder_2001`). I write Python and build tools for my Linux desktop. I started [rt-PDF](https://github.com/RydertHuGlIfE/rt-PDF) because I couldn’t find a reader I liked. Now I can compare two papers and turn my highlights into study notes without leaving the app.
 
-My other experiments involve getting **JARVIS** to respond to voice commands, tracking hand gestures and teaching an agent to play **Minesweeper**.
+I also like problems where the next move isn’t obvious. In [Minesweeper](https://github.com/RydertHuGlIfE/IITD_Feb26_RL_MINESWEEPER), that means training an agent to pick a square when the clues don’t give it a sure answer.
 
 ```python
 class Ryder:
-    name = "Varun Chauhan"
-    alias = "Ryder_2001"
-    focus = ["Python", "AI/ML", "Systems programming"]
-    interests = ["LLMs", "Reinforcement learning", "Terminal UIs", "Cybersecurity"]
+    building = ["JARVIS voice assistant", "Face and hand tracking"]
+    exploring = ["LLMs", "Reinforcement learning", "Cybersecurity"]
+    interests = ["Systems programming", "Terminal UIs", "Linux"]
     philosophy = "Ship code. Break things. Learn faster."
 ```
 
-## <img src="./assets/activity.svg" width="24" align="middle" alt=""> GitHub stats & streak
+<h2><img src="./assets/activity.svg" width="100%" alt="GitHub stats &amp; streak"></h2>
 
 <p align="center">
   <a href="https://github.com/RydertHuGlIfE?tab=followers"><img src="https://img.shields.io/github/followers/RydertHuGlIfE?style=for-the-badge&amp;logo=github&amp;label=Followers&amp;labelColor=0d1d2d&amp;color=5bf2ba" alt="GitHub followers"></a>
@@ -41,46 +40,32 @@ class Ryder:
   </picture>
 </p>
 
-## <img src="./assets/projects.svg" width="24" align="middle" alt=""> Featured projects
+<h2><img src="./assets/projects.svg" width="100%" alt="Featured projects"></h2>
 
-### 📄 [rt-PDF ↗](https://github.com/RydertHuGlIfE/rt-PDF) · Offline PDF reader and editor for Linux
+<p align="center">
+  <a href="https://github.com/RydertHuGlIfE/rt-PDF">
+    <picture>
+      <source media="(max-width: 760px)" srcset="./assets/repo-rt-pdf-small.svg">
+      <img src="./assets/repo-rt-pdf.svg" alt="rt-PDF — Offline Linux PDF reader and editor with split view and Markdown export">
+    </picture>
+  </a>
+</p>
 
-Open a textbook and a lab guide side by side. Highlight a passage, add a note, then export your highlights to Markdown with the original page numbers.
+<p align="center">
+  <a href="https://github.com/RydertHuGlIfE/rstui"><img src="./assets/repo-velltui.svg" width="360" alt="VELLTUI — Browse local and remote files and manage rsync transfers over SSH"></a>
+  <a href="https://github.com/RydertHuGlIfE/IITD_Feb26_RL_MINESWEEPER"><img src="./assets/repo-minesweeper.svg" width="360" alt="RL Minesweeper — Train a Minesweeper agent with SFT and Reinforce4D"></a>
+</p>
 
-`Python` `Linux` `PDF editing` `Study tools`
+<p align="center">
+  <a href="https://github.com/RydertHuGlIfE/Jam_bo"><img src="./assets/repo-jam.svg" width="360" alt="Jam_bo — Listen to music in sync with friends and family"></a>
+  <a href="https://github.com/RydertHuGlIfE/KitaabGyaani"><img src="./assets/repo-kitaab.svg" width="360" alt="KitaabGyaani — Ask questions about your documents using LLMs"></a>
+</p>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🖥️ <a href="https://github.com/RydertHuGlIfE/rstui">VELLTUI ↗</a></h3>
-      <p>Browse local and remote files, switch between server profiles and watch transfers progress without leaving the terminal.</p>
-      <code>Python</code> <code>rsync</code> <code>SSH</code> <code>TUI</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3>💣 <a href="https://github.com/RydertHuGlIfE/IITD_Feb26_RL_MINESWEEPER">RL Minesweeper ↗</a></h3>
-      <p>Can an agent learn which tile to reveal next? I train it on example moves, then let it improve through reinforcement learning.</p>
-      <code>Python</code> <code>SFT</code> <code>Reinforce4D</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎧 <a href="https://github.com/RydertHuGlIfE/Jam_bo">Jam_bo ↗</a></h3>
-      <p>Start a shared listening session so friends and family can hear the same song in sync, wherever they are.</p>
-      <code>Python</code> <code>Flask</code> <code>Audio</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📖 <a href="https://github.com/RydertHuGlIfE/KitaabGyaani">KitaabGyaani ↗</a></h3>
-      <p>Ask questions about your own documents and follow up in the same conversation to explore a topic in more depth.</p>
-      <code>Python</code> <code>LLMs</code> <code>Document Q&amp;A</code>
-    </td>
-  </tr>
-</table>
-
-## <img src="./assets/progress.svg" width="24" align="middle" alt=""> Currently building
+<h2><img src="./assets/progress.svg" width="100%" alt="Currently building"></h2>
 
 <img src="./assets/builds.svg" width="100%" alt="Project progress — JARVIS AI Voice System 60%, Jam_bo 60%, KitaabGyaani 30%, VELLTUI 90%, RL Minesweeper 80%, AI Discord Bot 90%, Gesture Tracking 50%, rt-PDF 30%, MicSWAP 60%">
 
-## <img src="./assets/stack.svg" width="24" align="middle" alt=""> Tech stack
+<h2><img src="./assets/stack.svg" width="100%" alt="Tech stack"></h2>
 
 <p align="center">
   <strong>Languages</strong><br><br>
@@ -101,19 +86,19 @@ Open a textbook and a lab guide side by side. Highlight a passage, add a note, t
   <code>LLMs</code> <code>Reinforcement learning</code> <code>SFT</code> <code>Terminal UIs</code> <code>rsync / SSH</code> <code>Voice &amp; gestures</code>
 </p>
 
----
-
-<h2 align="center">Let’s connect</h2>
+<h2><img src="./assets/connect.svg" width="100%" alt="Let’s connect"></h2>
 
 <p align="center">
-  Working on a Linux tool or training a game agent? I’d love to hear about it.
+  <strong>What’s one thing you wish worked better on Linux?</strong><br>
+  Tell me on Discord. If you’re building something similar, I’d love to see your repo.
 </p>
 
 <p align="center">
-  <a href="https://portfolio-cyan-iota-24.vercel.app/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/varun-chauhan-174107288/">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="https://discord.com/users/844143559509803023">Discord</a> &nbsp; · &nbsp;
-  <a href="https://github.com/RydertHuGlIfE?tab=repositories">All repositories</a>
+  <a href="https://discord.com/users/844143559509803023"><img src="./assets/discord.svg" alt="Message me on Discord" height="32"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/varun-chauhan-174107288/"><img src="./assets/linkedin.svg" alt="Connect on LinkedIn" height="32"></a>&nbsp;
+  <a href="https://portfolio-cyan-iota-24.vercel.app/"><img src="./assets/portfolio.svg" alt="Portfolio" height="32"></a>
 </p>
 
-<p align="center"><samp>⭐ If you find a tool you like, give it a star!</samp></p>
+<p align="center">
+  <a href="https://github.com/RydertHuGlIfE?tab=repositories">Browse all repositories ↗</a>
+</p>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="179" viewBox="0 0 360 179" role="img">
+  <title>RL Minesweeper · Train an agent on example moves, then use reinforcement learning to improve its next pick.</title>
+  <defs>
+    <linearGradient id="night" x2="1" y2=".15">
+      <stop stop-color="#081624"/><stop offset=".55" stop-color="#0a1d2b"/><stop offset="1" stop-color="#0c303a"/>
+    </linearGradient>
+    <linearGradient id="fade">
+      <stop stop-color="#0a1c2b" stop-opacity="0"/><stop offset="1" stop-color="#0a1c2b"/>
+    </linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".8" fill="#92e8da" opacity=".09"/>
+    </pattern>
+    <clipPath id="edge"><rect width="360" height="179" rx="15"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="360" height="179" fill="url(#night)"/>
+    <rect x="180" width="360" height="179" fill="url(#dots)"/>
+    <rect x="180" width="116" height="179" fill="url(#fade)" transform="translate(476 0) scale(-1 1)"/>
+    <g transform="translate(205 40) scale(0.57 1)" fill="none" stroke="#62d9c3" stroke-opacity="0.09">
+      <path d="M-30 82C100 45 90 -22 194 -13S280 -100 390 -90"/>
+      <path d="M-30 90C100 54 90 -16 194 -6S280 -90 390 -80"/>
+      <path d="M-30 98C100 63 90 -10 194 1S280 -80 390 -70"/>
+      <path d="M-30 106C100 72 90 -4 194 8S280 -70 390 -60"/>
+      <path d="M-30 114C100 81 90 2 194 15S280 -60 390 -50"/>
+      <path d="M-30 122C100 90 90 8 194 22S280 -50 390 -40"/>
+      <path d="M-30 130C100 99 90 14 194 29S280 -40 390 -30"/>
+      <path d="M-30 138C100 108 90 20 194 36S280 -30 390 -20"/>
+      <path d="M-30 146C100 117 90 26 194 43S280 -20 390 -10"/>
+      <path d="M-30 154C100 126 90 32 194 50S280 -10 390 0"/>
+      <path d="M-30 162C100 135 90 38 194 57S280 0 390 10"/>
+      <path d="M-30 170C100 144 90 44 194 64S280 10 390 20"/>
+    </g>
+    <rect width="360" height="179" fill="#071322" opacity=".24"/>
+  </g>
+  <rect x=".5" y=".5" rx="15" width="359" height="178" stroke="#213c49" fill="none"/>
+  <path transform="translate(21 18)" d="M14 7a7 7 0 1 0 .01 0M14 2v5m0 14v5M2 14h5m14 0h5M5 5l4 4m10 10 4 4M5 23l4-4m10-10 4-4M11 13l1-1" stroke="#8dcaff" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+  <text x="62" y="40" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="start" fill="#eef7fd" font-weight="bold">RL Minesweeper</text>
+  <path transform="translate(322 25)" d="M0 13 13 0M1 0H13V12" stroke="#8dcaff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+  <text x="22" y="75" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="start" fill="#cadde7" font-weight="normal">Train an agent on example moves,</text>
+  <text x="22" y="98" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="start" fill="#cadde7" font-weight="normal">then use reinforcement learning to</text>
+  <text x="22" y="121" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="start" fill="#cadde7" font-weight="normal">improve its next pick.</text>
+  <text x="22" y="159" font-family="monospace" font-size="14" text-anchor="start" fill="#8dcaff" font-weight="normal">Python  /  SFT  /  Reinforce4D</text>
+</svg>
