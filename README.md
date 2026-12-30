@@ -15,7 +15,7 @@
 </p>
 
 <p>
-  <picture><source media="(max-width: 760px)" srcset="./assets/bio-ai-small.svg"><img src="./assets/bio-ai.svg" width="100%" alt="For fun, I'm teaching an agent to play Minesweeper and building JARVIS, my AI voice assistant."></picture>
+  <picture><source media="(max-width: 760px)" srcset="./assets/bio-ai-small.svg"><img src="./assets/bio-ai.svg" width="100%" alt="I trained an agent to play Minesweeper. Now I'm building JARVIS, my AI voice assistant."></picture>
 </p>
 
 <h3><img src="./assets/projects.svg" alt="Featured projects"></h3>
@@ -32,7 +32,7 @@
 
 <picture>
     <source media="(max-width: 760px)" srcset="./assets/builds-small.svg">
-    <img src="./assets/builds.svg" width="100%" alt="Project progress — JARVIS AI Voice System 60%, Jam_bo 60%, KitaabGyaani 30%, VELLTUI 90%, RL Minesweeper 80%, AI Discord Bot 90%, Gesture Tracking 50%, rt-PDF 30%, MicSWAP 60%">
+    <img src="./assets/builds.svg" width="100%" alt="Project progress — JARVIS AI Voice System 60%, Jam_bo 95%, KitaabGyaani 100%, VELLTUI 90%, RL Minesweeper 100%, AI Discord Bot 90%, rt-PDF 100%, MicSWAP 60%">
   </picture>
 
 <h3><img src="./assets/activity.svg" alt="GitHub activity"></h3>
@@ -64,7 +64,7 @@
 </p>
 
 <p align="center">
-  <code>LLMs</code> <code>Reinforcement learning</code> <code>Systems programming</code> <code>Cybersecurity</code> <code>Gesture tracking</code>
+  <code>LLMs</code> <code>Reinforcement learning</code> <code>Systems programming</code> <code>Cybersecurity</code>
 </p>
 
 <h3><img src="./assets/connect.svg" alt="Let’s connect"></h3>
