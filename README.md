@@ -31,8 +31,8 @@
 <h3><img src="./assets/progress.svg" alt="Build progress"></h3>
 
 <picture>
-    <source media="(max-width: 760px)" srcset="./assets/builds-small.svg">
-    <img src="./assets/builds.svg" width="100%" alt="Project progress — JARVIS AI Voice System 60%, Jam_bo 95%, KitaabGyaani 100%, VELLTUI 90%, RL Minesweeper 100%, AI Discord Bot 90%, rt-PDF 100%, MicSWAP 60%">
+    <source media="(max-width: 760px)" srcset="./assets/progress-meters-small.svg">
+    <img src="./assets/progress-meters.svg" width="100%" alt="Project progress — JARVIS AI Voice System 60%, Jam_bo 95%, KitaabGyaani 100%, VELLTUI 90%, RL Minesweeper 100%, AI Discord Bot 90%, rt-PDF 100%, MicSWAP 60%">
   </picture>
 
 <h3><img src="./assets/activity.svg" alt="GitHub activity"></h3>
